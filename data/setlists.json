@@ -1,7 +1,20 @@
 {
-  "updatedAt": "2026-11-28T03:38:02.254Z",
-  "count": 97,
+  "updatedAt": "2026-12-05T03:12:39.523Z",
+  "count": 98,
   "setlists": [
+    {
+      "videoId": "OgSFOrAN5KI",
+      "url": "https://youtu.be/OgSFOrAN5KI",
+      "date": "2026-10-30",
+      "approx": false,
+      "songs": [
+        "찬양하세",
+        "온 세상 창조주",
+        "거룩한 성전에 거하시며",
+        "거룩 영원히"
+      ],
+      "rawTitle": "금요성령집회 찬양 | 찬양하세 / 온 세상 창조주 / 거룩한 성전에 거하시며 / 거룩 영원히 (2026.10.30)"
+    },
     {
       "videoId": "cZZQgUi7uiY",
       "url": "https://youtu.be/cZZQgUi7uiY",

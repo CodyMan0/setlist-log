@@ -1,7 +1,20 @@
 {
-  "updatedAt": "2026-11-28T03:38:02.254Z",
-  "count": 194,
+  "updatedAt": "2026-12-05T03:12:39.523Z",
+  "count": 195,
   "setlists": [
+    {
+      "videoId": "fyg_f5Ko1jo",
+      "url": "https://youtu.be/fyg_f5Ko1jo",
+      "date": "2026-11-08",
+      "approx": false,
+      "songs": [
+        "다윗의 기도",
+        "왕 되신 주께 감사하세",
+        "Sings My Soul",
+        "비 준비하시니"
+      ],
+      "rawTitle": "INTOUCH WORSHIP│다윗의 기도, 왕 되신 주께 감사하세, Sings My Soul, 비 준비하시니 20261108"
+    },
     {
       "videoId": "KFFdFXe-0UI",
       "url": "https://youtu.be/KFFdFXe-0UI",
