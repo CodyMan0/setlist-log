@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-12T11:34:59.430Z",
-  "count": 195,
+  "updatedAt": "2026-12-19T00:57:44.997Z",
+  "count": 196,
   "setlists": [
+    {
+      "videoId": "Qx5paMbAdOs",
+      "url": "https://youtu.be/Qx5paMbAdOs",
+      "date": "2026-11-22",
+      "approx": false,
+      "songs": [
+        "왕의 왕 주의 주",
+        "주의 사랑 우리 안에",
+        "소원",
+        "하늘 보좌",
+        "주 경외함으로 서리라"
+      ],
+      "rawTitle": "INTOUCH WORSHIP│왕의 왕 주의 주, 주의 사랑 우리 안에, 소원, 하늘 보좌, 주 경외함으로 서리라 20261122"
+    },
     {
       "videoId": "fyg_f5Ko1jo",
       "url": "https://youtu.be/fyg_f5Ko1jo",
