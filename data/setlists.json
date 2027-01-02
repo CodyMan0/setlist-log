@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-26T01:54:42.096Z",
-  "count": 98,
+  "updatedAt": "2027-01-02T02:19:09.253Z",
+  "count": 99,
   "setlists": [
+    {
+      "videoId": "hjloXOdhTYU",
+      "url": "https://youtu.be/hjloXOdhTYU",
+      "date": "2026-11-20",
+      "approx": false,
+      "songs": [
+        "찬양하라 복되신 구세주 예수",
+        "주 예수의 이름 높이세",
+        "주 임재 안에서",
+        "천국의 찬양",
+        "우리 주 하나님",
+        "거룩한 하나님"
+      ],
+      "rawTitle": "금요성령집회 찬양 | 찬양하라 복되신 구세주 예수 / 주 예수의 이름 높이세 / 주 임재 안에서 / 천국의 찬양 / 우리 주 하나님 / 거룩한 하나님 (2026.11.20)"
+    },
     {
       "videoId": "OgSFOrAN5KI",
       "url": "https://youtu.be/OgSFOrAN5KI",
